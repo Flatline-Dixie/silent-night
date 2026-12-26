@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: silent-night
+Version: 0.1.0
+Summary: A local CLI for scanning source files and inspecting authorized public website source
+Requires-Python: >=3.10

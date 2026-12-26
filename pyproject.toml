@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silent-night"
+version = "0.1.0"
+description = "A local CLI for scanning source files and inspecting authorized public website source"
+requires-python = ">=3.10"
+
+[project.scripts]
+silent-night = "silentnight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
